@@ -2,7 +2,7 @@
 
 A free, open, hands-on course on Claude Code: from your first session to hooks, MCP servers, plugins, agent teams and unattended runs in CI.
 
-**Read it here: https://rupeshkoirala.github.io/learnclaudecode/**
+**Read it here: https://cc.rupeshkoirala.com/**
 
 - 23 lessons, each with a mental picture, a worked example you run yourself, common mistakes, a self-check quiz and a note of what was verified.
 - 6 projects with starter folders under `projects/`, each with tests that run on the Python standard library.

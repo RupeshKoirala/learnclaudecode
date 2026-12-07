@@ -164,8 +164,8 @@ def main():
             "html": home_body(nav)}
     write("index.html", page(home, nav, kind="home", root=""))
     write("404.html", page({"title": "Page not found", "slug": "404", "toc": [], "src": "", "summary": "",
-                            "html": '<p>That page does not exist. <a href="/learnclaudecode/index.html">Back to the course</a>.</p>'},
-                           nav, kind="page", root="/learnclaudecode/"))
+                            "html": '<p>That page does not exist. <a href="/index.html">Back to the course</a>.</p>'},
+                           nav, kind="page", root="/"))
     write(".nojekyll", "")
     check_links()
     if errors:

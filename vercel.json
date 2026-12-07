@@ -1,0 +1,7 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "python3 -m venv /tmp/lcc-venv && /tmp/lcc-venv/bin/pip install -q -r requirements.txt",
+  "buildCommand": "/tmp/lcc-venv/bin/python build.py",
+  "outputDirectory": "site"
+}

@@ -20,6 +20,7 @@ jobs:
           python-version: "3.12"
       - run: pip install -r requirements.txt
       - run: python build.py
+      - run: python tools/redirect_pages.py site
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
