@@ -1,0 +1,8 @@
+{
+  "session_id": "sess-guardrails-001",
+  "transcript_path": "${PROJECT}/.transcript.jsonl",
+  "cwd": "${PROJECT}",
+  "hook_event_name": "SessionStart",
+  "source": "startup",
+  "model": "claude-sonnet-4-5"
+}

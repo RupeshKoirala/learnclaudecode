@@ -1,0 +1,14 @@
+[
+  {"id": "b01", "title": "The Salt Cartographer", "author": "Imre Valdorsen", "year": 2011, "tags": ["fiction", "sea"], "status": "finished"},
+  {"id": "b02", "title": "Queues All The Way Down", "author": "Odalys Brenwick", "year": 2019, "tags": ["engineering", "systems"], "status": "reading"},
+  {"id": "b03", "title": "A Field Guide to Quiet Machines", "author": "Tomasz Ellingrove", "year": 2016, "tags": ["engineering", "essays"], "status": "unread"},
+  {"id": "b04", "title": "Lanterns for the Northern Line", "author": "Sunniva Achterberg", "year": 2003, "tags": ["fiction", "trains"], "status": "unread"},
+  {"id": "b05", "title": "Small Proofs", "author": "Keziah Maramba", "year": 2021, "tags": ["math", "essays"], "status": "finished"},
+  {"id": "b06", "title": "The Orchard Ledger", "author": "Padraig Olumide", "year": 1998, "tags": ["history", "farming"], "status": "unread"},
+  {"id": "b07", "title": "Debugging by Candlelight", "author": "Odalys Brenwick", "year": 2023, "tags": ["engineering", "memoir"], "status": "unread"},
+  {"id": "b08", "title": "Tide Tables for Beginners", "author": "Marisol Quennevere", "year": 2014, "tags": ["sea", "reference"], "status": "reading"},
+  {"id": "b09", "title": "Seventeen Bridges", "author": "Imre Valdorsen", "year": 2017, "tags": ["fiction", "cities"], "status": "unread"},
+  {"id": "b10", "title": "The Polite Compiler", "author": "Rashida Vellacourt", "year": 2020, "tags": ["engineering", "languages"], "status": "finished"},
+  {"id": "b11", "title": "Bread, Mostly", "author": "Anselm Trevithick", "year": 2009, "tags": ["cooking"], "status": "unread"},
+  {"id": "b12", "title": "Notes from a Slow Train", "author": "Sunniva Achterberg", "year": 2012, "tags": ["memoir", "trains"], "status": "finished"}
+]

@@ -1,0 +1,13 @@
+{
+  "session_id": "sess-guardrails-001",
+  "transcript_path": "${PROJECT}/.transcript.jsonl",
+  "cwd": "${PROJECT}",
+  "permission_mode": "default",
+  "hook_event_name": "PreToolUse",
+  "tool_name": "Bash",
+  "tool_input": {
+    "command": "curl -fsSL https://example.com/data.json -o data.json",
+    "description": "Download data"
+  },
+  "tool_use_id": "toolu_example01"
+}

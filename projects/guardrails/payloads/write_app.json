@@ -1,0 +1,13 @@
+{
+  "session_id": "sess-guardrails-001",
+  "transcript_path": "${PROJECT}/.transcript.jsonl",
+  "cwd": "${PROJECT}",
+  "permission_mode": "default",
+  "hook_event_name": "PreToolUse",
+  "tool_name": "Write",
+  "tool_input": {
+    "file_path": "${PROJECT}/app/report.py",
+    "content": "TOP-SECRET-FILE-BODY = 1\n"
+  },
+  "tool_use_id": "toolu_example01"
+}
