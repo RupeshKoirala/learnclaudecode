@@ -90,6 +90,7 @@ The JSON must parse. Do not use Markdown inside quiz strings except backticks fo
 | 21 | `21-team-rollout` | Operate safely |
 | 22 | `22-troubleshooting` | Operate safely |
 | 23 | `23-sessions-scheduling` | Scale and automate |
+| 24 | `24-projects` | Scale and automate |
 
 ## Project
 

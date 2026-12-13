@@ -40,6 +40,7 @@ Three related tools are not isolation by themselves:
 - **Session names.** `claude -n auth-refactor` or `/rename auth-refactor` lets you return with `claude --resume auth-refactor` or `/resume auth-refactor`.
 - **`/batch <instruction>`.** A bundled skill that splits one large change into 5 to 30 units, shows you the plan, then runs one background subagent per unit, each in its own worktree.
 - **Cloud sessions.** `claude --cloud "task"` starts a session on Anthropic's infrastructure from your repository's GitHub remote. `claude --teleport` pulls one back into your terminal.
+- **Projects.** At `claude.ai/code` or in the desktop app, one conversation starts and tracks parallel cloud threads for you, each on its own branch, so they need no worktrees. A thread you ask to run on your computer through `claude remote-control --spawn worktree` gets one. See [Projects](24-projects.html).
 
 ## When to use it
 

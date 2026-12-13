@@ -22,6 +22,7 @@ Everything here was checked against the official docs or `claude --help`. Claude
 | `claude mcp` | Configure MCP servers (`add`, `list`, `get`, `remove`, `reset-project-choices`) |
 | `claude plugin` | Manage plugins |
 | `claude agents` | Open agent view for background sessions |
+| `claude remote-control` | Let claude.ai, the phone app or a project thread start sessions in this folder; `--spawn worktree` isolates each one |
 | `claude purge [path]` | Delete a project's local Claude Code state; `--dry-run` previews |
 
 ## CLI flags
@@ -229,6 +230,24 @@ Use `Edit(path)` and `Read(path)` for file rules: `Write(path)`, `Glob(path)` an
 
 A command hook that exits with code 2 blocks the action on events that can be blocked; stderr becomes the feedback.
 
+## Projects
+
+Projects run in the browser at `claude.ai/code`, in the desktop app's Code tab and in the mobile app, not in the CLI or IDE extensions. Public beta. See [Projects](lessons/24-projects.html).
+
+| You want to | Where |
+| --- | --- |
+| Create a project | **Projects** in the sidebar (or **More**), then **New project**; `claude.ai/code/projects/browse` |
+| Rules every thread starts with | **Project settings > Memory > Project instructions** (up to 16,000 characters) |
+| Read or delete what Claude remembered | **Project settings > Memory** |
+| Repositories and cloud environment | **Project settings > Environment** |
+| Model for threads and for the coordinator | **Project settings > General** |
+| Tokens by thread | **Project settings > Usage** |
+| Run one thread on your computer | `claude remote-control` in the folder, then **Work locally** from the **+** menu |
+| Stop everything for now | **Project settings > Advanced > Pause** |
+| Turn on for Team or Enterprise | Owner: Cloud sessions, then Chat and Cowork unified, then Project coordinator |
+
+Cloud threads load each repository's `CLAUDE.md`, skills, agents and commands, but not its `.mcp.json`, hooks, permission rules or `env`.
+
 ## Environment variables
 
 | Variable | Purpose |
@@ -264,4 +283,4 @@ A command hook that exits with code 2 blocks the action on events that can be bl
 
 Variables can also be set in the `env` block of a settings file.
 
-**Verified:** 2026-12-06 against the official docs pages `cli-reference`, `commands`, `interactive-mode`, `settings`, `managed-settings`, `claude-directory`, `permissions`, `permission-modes`, `hooks`, `hooks-guide`, `mcp`, `memory`, `keybindings`, `env-vars`, `monitoring-usage` and `setup`, and against `claude --help` on Claude Code 2.1.332. Rows are a selection; the docs list more.
+**Verified:** 2026-12-06 against the official docs pages `cli-reference`, `commands`, `interactive-mode`, `settings`, `managed-settings`, `claude-directory`, `permissions`, `permission-modes`, `hooks`, `hooks-guide`, `mcp`, `memory`, `keybindings`, `env-vars`, `monitoring-usage`, `setup` and (on 2026-12-08) `claude-projects`, and against `claude --help` on Claude Code 2.1.332. Rows are a selection; the docs list more.

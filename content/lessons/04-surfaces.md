@@ -159,7 +159,7 @@ Cloud sessions share your plan's rate limits with everything else you do. There 
 - Outbound HTTPS only. It opens no inbound ports on your machine.
 - While connected, the transcript is stored on Anthropic's servers so the other device can show it.
 
-`claude remote-control` (short form `claude rc`) runs a server that accepts several sessions started from the web or phone. `--spawn worktree` gives each one its own git worktree. [Worktrees and parallel work](16-worktrees-parallel.html) explains why that matters.
+`claude remote-control` (short form `claude rc`) runs a server that accepts several sessions started from the web or phone. `--spawn worktree` gives each one its own git worktree. [Worktrees and parallel work](16-worktrees-parallel.html) explains why that matters. A [project](24-projects.html) uses the same server to run a thread on your computer.
 
 ### VS Code and JetBrains are built differently
 
